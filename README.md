@@ -49,7 +49,7 @@ Chunking — 10,000 chars, 1,000 overlap (LangChain)
 Embedding + FAISS Index (Google embedding-001)
     │
     ▼
-User Question ──► Similarity Search ──► Gemini Pro ──► Answer
+User Question → Similarity Search → Gemini Pro → Answer
 ```
 
 1. **Extract** — PyPDF2 reads every page of every uploaded PDF and concatenates the raw text
@@ -65,7 +65,6 @@ User Question ──► Similarity Search ──► Gemini Pro ──► Answer
 pdf-chat-gemini/
 │
 ├── app.py                  # Streamlit app — all core logic
-├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
@@ -133,7 +132,3 @@ Then open `http://localhost:8501` in your browser.
 - **Local vector store** — FAISS runs entirely on your machine after the initial embedding step; no cloud vector DB or additional API is needed
 
 ---
-
-## License
-
-MIT — free to use, fork, and adapt.
